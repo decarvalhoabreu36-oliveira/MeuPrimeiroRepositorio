@@ -1,11 +1,14 @@
+# Cumprimentar o mundo
 print("Hello World!")
 import random
 
+# Criar uma função para gerar um número entre 1 e 20
 def jogo_adivinhacao():
     numero_secreto = random.randint(1, 20)
     tentativas = 0
     acertou = False
-
+    
+# Pedir um número ao utilizador e mostrar o resultado
     print("Bem-vindo ao Jogo da Adivinhação!")
     print("Estou a pensar num número entre 1 e 20.")
 
